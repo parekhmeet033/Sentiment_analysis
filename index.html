@@ -1,10 +1,10 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-<meta charset="UTF-8" />
-<meta name="viewport" content="width=device-width, initial-scale=1.0" />
-<title>ReviewLens — IMDB Sentiment Analyzer</title>
-<link rel="stylesheet" href="style.css" />
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>ReviewLens — IMDB Sentiment Analyzer</title>
+  <link rel="stylesheet" href="style.css" />
 </head>
 <body>
 
@@ -22,19 +22,15 @@
   <!-- HOME -->
   <section id="home" class="section hero">
     <h1>ReviewLens</h1>
-    <p class="subtitle">A Logistic Regression model that reads a movie review and tells you,
-      in plain terms, whether the writer liked the film or not.</p>
-    <p class="description">Trained on 50,000 IMDB reviews using TF-IDF text features,
-      ReviewLens turns raw opinions into a clear Positive or Negative call — instantly.</p>
+    <p class="subtitle">A Logistic Regression model that reads a movie review and tells you, in plain terms, whether the writer liked the film or not.</p>
+    <p class="description">Trained on 50,000 IMDB reviews using TF-IDF text features, ReviewLens turns raw opinions into a clear Positive or Negative call — instantly.</p>
     <a href="#analyze" class="cta-button">Try it on a review ↓</a>
   </section>
 
   <!-- HOW IT WORKS -->
   <section id="how-it-works" class="section">
-    <div class="section-header">
-      <h2>How ReviewLens Decodes Sentiment</h2>
-      <p class="section-subtitle">Step inside the AI engine to see how raw human language is transformed into mathematical emotion scores.</p>
-    </div>
+    <h2>How ReviewLens Decodes Sentiment</h2>
+    <p class="section-subtitle">Step inside the AI engine to see how raw human language is transformed into mathematical emotion scores.</p>
 
     <!-- Interactive Stepper Track -->
     <div class="interactive-pipeline">
@@ -44,19 +40,16 @@
           <span class="step-icon">🧹</span>
           <span class="step-title">Text Sanitization</span>
         </button>
-        <div class="track-connector"></div>
         <button class="pipeline-node" data-step="2">
           <span class="step-num">02</span>
           <span class="step-icon">📊</span>
           <span class="step-title">TF-IDF Vectorization</span>
         </button>
-        <div class="track-connector"></div>
         <button class="pipeline-node" data-step="3">
           <span class="step-num">03</span>
           <span class="step-icon">⚖️</span>
           <span class="step-title">Logistic Decision</span>
         </button>
-        <div class="track-connector"></div>
         <button class="pipeline-node" data-step="4">
           <span class="step-num">04</span>
           <span class="step-icon">🎯</span>
@@ -67,15 +60,12 @@
       <!-- Live Interactive Sandbox Input -->
       <div class="sandbox-input-box">
         <label for="demo-input" class="sandbox-label">💡 Test Custom Text Live in Inspector:</label>
-        <input type="text" id="demo-input" value="<p>An absolute masterpiece! Stunning visuals & brilliant acting.</p>" placeholder="Type any review snippet to test live pipeline..." />
+        <input type="text" id="demo-input" value="<p>An absolute masterpiece! Stunning visuals &amp; brilliant acting.</p>" placeholder="Type any review snippet to test live pipeline..." />
       </div>
 
       <!-- Active Step Detail & Live X-Ray Inspector -->
       <div class="pipeline-display">
-        <div class="step-detail-card" id="step-detail">
-          <!-- Content dynamically rendered via script.js -->
-        </div>
-
+        <div class="step-detail-card" id="step-detail"></div>
         <div class="xray-preview">
           <div class="xray-header">
             <span class="xray-dot red"></span>
@@ -83,16 +73,12 @@
             <span class="xray-dot green"></span>
             <span class="xray-title">Live Pipeline Visualizer</span>
           </div>
-          <div class="xray-body" id="xray-content">
-            <!-- Dynamic interactive visual demo rendered via script.js -->
-          </div>
+          <div class="xray-body" id="xray-content"></div>
         </div>
       </div>
 
       <!-- Mathematical Theory & ML Deep-Dive Card -->
-      <div class="theory-card" id="theory-card">
-        <!-- Math & ML Theory content dynamically updated via script.js -->
-      </div>
+      <div class="theory-card" id="theory-card"></div>
     </div>
   </section>
 
@@ -132,22 +118,10 @@
   <section id="model-info" class="section model-info">
     <h2>Model Information</h2>
     <div class="info-grid">
-      <div class="info-item">
-        <span class="info-label">Dataset</span>
-        <span class="info-value">IMDB Reviews (50,000 labeled reviews)</span>
-      </div>
-      <div class="info-item">
-        <span class="info-label">Model</span>
-        <span class="info-value">Logistic Regression</span>
-      </div>
-      <div class="info-item">
-        <span class="info-label">Features</span>
-        <span class="info-value">TF-IDF (max 5,000 features)</span>
-      </div>
-      <div class="info-item">
-        <span class="info-label">Classes</span>
-        <span class="info-value">Positive / Negative</span>
-      </div>
+      <div class="info-item"><span class="info-label">Dataset</span><span class="info-value">IMDB Reviews (50,000 labeled reviews)</span></div>
+      <div class="info-item"><span class="info-label">Model</span><span class="info-value">Logistic Regression</span></div>
+      <div class="info-item"><span class="info-label">Features</span><span class="info-value">TF-IDF (max 5,000 features)</span></div>
+      <div class="info-item"><span class="info-label">Classes</span><span class="info-value">Positive / Negative</span></div>
     </div>
   </section>
 
