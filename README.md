@@ -90,3 +90,10 @@ request time.
 | Model | scikit-learn (TF-IDF + Logistic Regression) |
 | Dataset | IMDB Reviews (50,000 rows) |
 | Hosting | Vercel (serverless Python function) |
+
+
+## Interpreting results
+
+The model was trained on IMDb movie reviews, so its predictions may be less reliable for other topics or writing styles. Sarcasm, mixed opinions, and context can also be difficult for a bag-of-words model.
+
+Treat the displayed score as a model output, not a guarantee that the classification is correct. Review the text and prediction together, especially for decisions where mistakes matter.
